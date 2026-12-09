@@ -2,8 +2,6 @@
 
 <img width="1201" height="721" alt="image" src="https://github.com/user-attachments/assets/1bdff665-1263-4a73-af9a-b81ad50a640f" />
 
-<img width="1201" height="721" alt="image" src="https://upload.wikimedia.org/wikipedia/commons/3/38/TuluBaravTuluScript.jpg" />
-
 This guide documents the development, modification, and maintenance of the **Baravu Tulu Tigalari Unicode font** using FontLab.
 
 Unlike a font-development tutorial that starts with an empty project, this guide focuses on working with an existing TrueType font. It covers importing the font, editing glyphs, preserving Unicode character mappings, maintaining OpenType functionality, updating font metadata, testing, and exporting the finished font.
