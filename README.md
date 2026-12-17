@@ -2,6 +2,8 @@
 
 <img width="1197" height="725" alt="image" src="https://github.com/user-attachments/assets/24d5ace0-42a3-45e8-a91e-f44f22c4e066" />
 
+https://upload.wikimedia.org/wikipedia/commons/3/38/TuluBaravTuluScript.jpg
+
 This guide documents the development, modification, and maintenance of the **Baravu Tulu Tigalari Unicode font** using FontLab.
 
 Unlike a font-development tutorial that starts with an empty project, this guide focuses on working with an existing TrueType font. It covers importing the font, editing glyphs, preserving Unicode character mappings, maintaining OpenType functionality, updating font metadata, testing, and exporting the finished font.
@@ -77,7 +79,7 @@ These tables are important for scripts such as Tigalari, where character sequenc
 ## Setting Up the Project
 
 1. Launch FontLab.
-2. Open the existing `Tulu.ttf` file using **File > Open**.
+2. Open the existing `TuluBaravu.ttf` file using **File > Open**.
 3. Inspect the glyph window and confirm that the existing glyphs have loaded.
 4. Inspect the font information and character mappings.
 5. Save a working copy in FontLab's native project format.
