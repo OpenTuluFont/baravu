@@ -49,7 +49,7 @@ Before beginning development, ensure that you have the following:
 
 Before editing Baravu, it is important to understand its existing structure.
 
-The current `Tulu.ttf` file contains:
+The current `TuluBaravu.ttf` file contains:
 
 | Property | Value |
 |---|---|
