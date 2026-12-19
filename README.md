@@ -1,6 +1,6 @@
 # Font Development with FontLab for Baravu
 
-<img width="1197" height="725" alt="image" src="https://github.com/user-attachments/assets/24d5ace0-42a3-45e8-a91e-f44f22c4e066" />
+<img width="1200" height="702" alt="image" src="https://github.com/user-attachments/assets/10a2a5d9-485d-448d-8392-6aac44c1863e" />
 
 https://upload.wikimedia.org/wikipedia/commons/3/38/TuluBaravTuluScript.jpg
 
