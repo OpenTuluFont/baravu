@@ -387,6 +387,7 @@ Special thanks to:
 
 - **Deepak Padukone** – [GitHub](https://github.com/deepakpadukone20)
 - **Prahlad Tantry** – [GitHub](https://github.com/PrahladTantry)
+- **Aahan Kotian** – [GitHub](https://github.com/AahanKotian)
 
 Their work on the original project provides the foundation for this fork.
 
