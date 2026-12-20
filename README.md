@@ -4,11 +4,33 @@
 
 https://upload.wikimedia.org/wikipedia/commons/3/38/TuluBaravTuluScript.jpg
 
+The current modified font is distributed as `TuluBaravu.ttf`. It preserves the original glyphs of the OpenTuluFont Baravu file while being Unicode compatible.
+
+## Known limitations and planned work: short e, short o and open ɛ
+
+### What is missing
+The Tulu-Tigalari block (U+11380–U+113FF) was added in Unicode 16.0 in September 2024. It covers the script as used for Sanskrit and for the Tulu literary tradition, but it doesn't yet include several vowels that are important for writing Tulu:
+
+- **Short e**, contrasting with the long ē that is already encoded
+- **Short o**, contrasting with the long ō that is already encoded
+- **Short ɛ** and **long ɛː** (the open e vowels)
+
+Tulu distinguishes vowels by length and openness in ways that Sanskrit does not. Without dedicated characters, a Tulu text can't mark these distinctions in plain Unicode, so it is ambiguous, or relies on conventions that other software won't recognise.
+
+### Current status
+The block contains unassigned code points, but nothing is guaranteed until the Unicode Technical Committee approves characters, and I don't know exactly which positions will be used. So the Baravu font can't map these vowels to standard code points today.
+
+### Plan
+When these vowels are encoded:
+1. We will draw the missing glyphs in the Baravu style, with both vowel-sign and independent-vowel forms where the standard defines them.
+2. We will map them to the official code points in the cmap and add shaping rules so that prebase placement and conjunct behaviour match the existing vowel signs.
+3. We will keep a fallback, if one exists, so documents written with the interim method still render.
+4. We will update this README and the test strings and publish a new release.
+
+Contributions are welcome, including reports of how Tulu writers currently type these vowels.
 This guide documents the development, modification, and maintenance of the **Baravu Tulu Tigalari Unicode font** using FontLab.
 
 Unlike a font-development tutorial that starts with an empty project, this guide focuses on working with an existing TrueType font. It covers importing the font, editing glyphs, preserving Unicode character mappings, maintaining OpenType functionality, updating font metadata, testing, and exporting the finished font.
-
-The current modified font is distributed as `TuluBaravu.ttf`. It preserves the original glyphs of the OpenTuluFont Baravu file while being Unicode compatible.
 
 ## Table of Contents
 
