@@ -60,7 +60,7 @@ The current `TuluBaravu.ttf` file contains:
 | Style | Regular |
 | Full name | Baravu Regular |
 | PostScript name | Baravu-Regular |
-| Version | 1.000 |
+| Version | 1.022 |
 | Glyph count | 1,281 |
 | Mapped Unicode code points | 163 |
 
@@ -128,7 +128,7 @@ To inspect or modify metadata:
 | Subfamily | Regular |
 | Full Name | Baravu Regular |
 | PostScript Name | Baravu-Regular |
-| Version | 1.000 |
+| Version | 1.022 |
 
 When producing additional styles, use consistent naming conventions, such as Baravu Bold or Baravu Italic, if those styles are actually developed.
 
