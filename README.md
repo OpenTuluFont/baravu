@@ -150,7 +150,7 @@ To inspect or modify metadata:
 | Subfamily | Regular |
 | Full Name | Baravu Regular |
 | PostScript Name | Baravu-Regular |
-| Version | 1.022 |
+| Version | 1.026 |
 
 When producing additional styles, use consistent naming conventions, such as Baravu Bold or Baravu Italic, if those styles are actually developed.
 
