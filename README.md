@@ -150,7 +150,7 @@ To inspect or modify metadata:
 | Subfamily | Regular |
 | Full Name | Baravu Regular |
 | PostScript Name | Baravu-Regular |
-| Version | 1.022 |
+| Version | 1.026 |
 
 When producing additional styles, use consistent naming conventions, such as Baravu Bold or Baravu Italic, if those styles are actually developed.
 
@@ -408,7 +408,6 @@ This project builds upon the original Baravu Tulu Tigalari font project and ackn
 Special thanks to:
 
 - **Deepak Padukone** – [GitHub](https://github.com/deepakpadukone20)
-- **Prahlad Tantry** – [GitHub](https://github.com/PrahladTantry)
 - **Aahan Kotian** – [GitHub](https://github.com/AahanKotian)
 
 Their work on the original project provides the foundation for this fork.
